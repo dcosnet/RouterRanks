@@ -8,7 +8,7 @@
 
 Buy a router off a shelf today and you're usually buying a black box. Vendor firmware that stops getting updates the day the support window closes. Wireless drivers locked behind NDAs. A bootloader that fights you the moment you try to flash anything of your own.
 
-The original OpenWrt Router Ranking charts -- `openwrt.bits-and-bytes.at`, 2011 & 2013 -- cut through that noise by grading mainstream hardware on its **open-source viability** and color-coding the verdict so you could read it at a glance. Same idea here, same green/blue/brown tiers, refreshed for the hardware that matters in November 2026.
+The original OpenWrt Router Ranking charts --  2011 & 2013 bottom of page -- cut through that noise by grading mainstream hardware on its **open-source viability** and color-coding the verdict so you could read it at a glance. Same idea here, same green/blue/brown tiers, refreshed for the hardware that matters in November 2026.
 
 ---
 
