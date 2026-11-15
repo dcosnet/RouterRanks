@@ -12,16 +12,14 @@ The ranking is not about raw throughput. It's about how open and how viable each
     ? Brown -- skip, or project-only. Discontinued, end-of-life, aging MIPS, or dead-platform hardware whose open-source support has withered.
 
 Both lists keep the original seven/five/four split: seven green, five blue, four brown.
-List 1 -- Free Open Source Supported Routers
 
-Free Open Source Supported Routers, 2026-11-15
+![./router-rank-2026-11-15.png](./router-rank-2026-11-15.png)
 
 The mainstream field: sixteen SOHO and edge routers you can actually buy, graded on OpenWrt support, SoC friendliness, RAM and flash headroom, and street price. The green band is dominated by MediaTek's MT798x family and genuinely open-hardware boards -- the Banana Pi BPI-R4 Pro leads with WiFi 7 and dual 10GbE SFP+, the OpenWrt One is the cheapest truly open board you can buy at $89, and the GL.iNet Flint 2 is the best plain SOHO value going. The usual Broadcom suspects (ASUS RT-AX86U) and the aging Marvell Armada boxes (WRT3200ACM, Turris Omnia) sit blue, penalized for closed drivers or stale silicon even when the hardware is otherwise fine. Brown is where aging and superseded gear lands -- the TP-Link Archer C7 is still cheap and fully supported, but its CPU is now genuinely too slow to recommend.
 
 Editable spreadsheet: router-rank-2026-11-15.gnumeric
-List 2 -- Powerful Open Source Supported Routers
 
-Powerful Open Source Supported Routers, 2026-11-15
+![./powerful-options-2026-11-15.png](./powerful-options-2026-11-15.png)
 
 A second list for people who outgrew the SOHO shelf. It covers the MikroTik CCR Cloud Core Router line (the 72- and 36-core Tilera beasts alongside the modern 100G ARM flagships), open-hardware ARM networking boards like the SolidRun Macchiatobin, fanless x86 from Topton, Supermicro, Protectli, and the PC Engines APU1 through APU4, an industrial Core-i box from Advantech, and two clever outliers -- the NanoPi R6S ARM SBC and the Ubiquiti EdgeRouter 4. Every device here runs an open-source OS the honest way: mainline OpenWrt, pfSense/OPNsense, or EdgeOS, flashed through the vendor's normal update path or a documented boot method. No locked bootloaders, no exploit-driven installs.
 
@@ -43,3 +41,9 @@ The charts are generated from a small Python pipeline so the lists stay reproduc
     scripts/build_powerful_options_2026.py -- List 2 data
 
 Both .gnumeric files open natively in Gnumeric and are plain gzipped XML underneath, so you can also hand-edit them if you'd rather skip the scripts.
+
+and lastly the old versions:
+
+![./router-rank-2013-02-20.png](./router-rank-2013-02-20.png)
+
+![./router-rank-2011-09-03.png](./router-rank-2011-09-03.png)
