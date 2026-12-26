@@ -30,8 +30,6 @@ Both lists keep the original **seven / five / four** split: seven green, five bl
 
 ![./router-rank-2026-11-15.png](./router-rank-2026-11-15.png)
 
-*Editable spreadsheet: `router-rank-2026-11-15.gnumeric`*
-
 Sixteen SOHO and edge routers you can actually buy, graded on OpenWrt support, SoC friendliness, RAM and flash headroom, and street price.
 
 - ? The green band is dominated by **MediaTek's MT798x family** and genuinely open-hardware boards. **Banana Pi BPI-R4 Pro** leads with WiFi 7 and dual 10GbE SFP+. **OpenWrt One** is the cheapest truly open board you can buy at **$89**. **GL.iNet Flint 2** is the best plain SOHO value going.
@@ -43,8 +41,6 @@ Sixteen SOHO and edge routers you can actually buy, graded on OpenWrt support, S
 ## List 2 -- The Powerful Options
 
 ![./powerful-options-2026-11-15.png](./powerful-options-2026-11-15.png)
-
-*Editable spreadsheet: `powerful-options-2026-11-15.gnumeric`*
 
 A second list for people who outgrew the SOHO shelf. It covers the **MikroTik CCR** Cloud Core Router line, open-hardware ARM networking boards like the **SolidRun Macchiatobin**, fanless x86 from **Topton**, **Supermicro**, **Protectli**, and **PC Engines APU1-APU4**, an industrial Core-i box from **Advantech**, and two clever outliers -- the **NanoPi R6S** ARM SBC and the **Ubiquiti EdgeRouter 4**.
 
@@ -79,22 +75,16 @@ This is a snapshot; OpenWrt support and street prices drift, so **re-check befor
 
 ---
 
-## Rebuilding and Extending
-
-The charts are generated from a small Python pipeline so the lists stay reproducible and easy to refresh. A shared library holds the palette and the Gnumeric/PNG rendering; each list is just a thin table of rows. **Add a device by appending a row and re-running the matching builder.**
-
-| Script | Role |
-|:---|:---|
-| `scripts/router_rank_lib.py` | Shared rendering and Gnumeric XML builder |
-| `scripts/build_router_rank_2026.py` | List 1 data |
-| `scripts/build_powerful_options_2026.py` | List 2 data |
-
-Both `.gnumeric` files open natively in Gnumeric and are plain gzipped XML underneath, so you can also hand-edit them if you'd rather skip the scripts.
-
----
-
 ## And Lastly -- The Old Versions
 
 ![./router-rank-2013-02-20.png](./router-rank-2013-02-20.png)
 
 ![./router-rank-2011-09-03.png](./router-rank-2011-09-03.png)
+
+---
+
+## License
+
+The text and all four charts (2011, 2013 and 2026) are licensed under
+[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) or any later
+version of the Attribution-ShareAlike license. See [LICENSE](LICENSE).
